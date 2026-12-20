@@ -1,3 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
 
-# Raw datasets
-raw_data/
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# Large raw datasets
+raw_data/*.csv
+
+# Model artifacts
+artifacts/models/*.pkl
+
+# Generated outputs
+outputs/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
